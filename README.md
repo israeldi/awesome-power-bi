@@ -100,6 +100,7 @@ Utilities that enhance Power BI development and administration.
 - [Bravo for Power BI](https://bravo.bi/) — Model management and optimization.
 - [Power BI Helper](https://powerbihelper.org/) — Documentation and dependency analysis.
 - [PBI Inspector](https://github.com/NatVanG/PBI-Inspector) — Quality and governance checks for Power BI projects.
+- [Report Export Preflight CLI](https://diego612.gumroad.com/l/report-export-preflight-cli) — Local macOS preview that checks exported report PDFs for configured error messages and page issues using text extraction and OCR.
 
 ## Communities
 
